@@ -84,9 +84,9 @@ Project update (12/19/26):
 - Currently gluing the aircraft together, see build progress pics below.
 
 <p float="left">
-  <img src="images/aerobreakdown.png" width="350">
-  <img src="images/3view.png" width="300">
-  <img src="images/airfoilselection.png" width="325">
+  <img src="images/separated geom.png" width="350">
+  <img src="images/centerbody blend.png" width="300">
+  <img src="images/outboard wings.png" width="325">
 </p>
 
 
